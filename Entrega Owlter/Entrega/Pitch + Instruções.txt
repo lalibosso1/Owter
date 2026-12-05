@@ -1,0 +1,12 @@
+Samuel Batista Viana - RM556566
+Larissa Queiroz Mattos Bosso - RM556599
+Otávio Cimino Sampietro Uzal - RM555007
+
+Link do vídeo pitch:
+https://www.youtube.com/watch?v=DVNYfuMrHCI
+
+Instruções:
+1. Abra a pasta do site na sua IDE de preferência
+2. Abra o terminal de sua IDE e digite 'npm install'
+3. Digite 'npm run dev' no terminal para abrir o servidor local
+4. Copie e cole ou segure ctrl e clique no link do servidor que foi aberto

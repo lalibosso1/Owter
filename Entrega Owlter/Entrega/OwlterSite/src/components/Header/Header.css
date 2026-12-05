@@ -1,0 +1,125 @@
+.container-nav-main, 
+.container-nav-alt {
+    opacity: 0;
+    transform: translateY(-20px);
+    transition: opacity 0.3s ease, transform 0.3s ease;
+    pointer-events: none;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    left: 0;
+    justify-content: center;
+    display: flex;
+    z-index: 1000;
+}
+
+.container-nav-main.ativo,
+.container-nav-alt.ativo {
+  opacity: 1;
+  transform: translateY(0);
+  pointer-events: auto;
+}
+
+.nav-main {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start; 
+    width: 100%;
+    padding: 0.5rem 1rem; 
+    gap: 15rem;
+}
+
+.container-nav-alt {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+}
+
+.nav-alt {
+    display: flex;
+    align-items: center;
+    justify-content: space-between; 
+    background-color: black;
+    color: white;
+    width: 80%;
+    border-radius: 0 0 0.4rem 0.4rem;
+    padding: 0.5rem 1rem; 
+    transition: all 0.3s ease;
+}
+
+.nav-main ul {
+    display: flex;
+    list-style: none;
+    align-items: center;
+    gap: rem; 
+    font-family: "Poppins", sans-serif;
+    font-size: 1.25rem;
+    font-weight: 300;
+    margin: 0;
+}
+
+.nav-main ul, .nav-alt ul {
+    display: flex;
+    list-style: none;
+    align-items: center;
+
+}
+
+
+.nav-main *:not(ul):hover {
+    cursor: pointer;
+    transform: scale(1.03);
+    transition: all 0.3s ease;
+}
+
+.nav-alt *:not(ul):hover {
+    cursor: pointer;
+    transform: scale(1.03);
+    transition: all 0.3s ease;
+}
+
+.nav-main li:not(:last-child) {
+    margin-right: 7rem;
+}
+
+.nav-alt ul {
+    display: flex;
+    list-style: none;
+    align-items: center;
+    gap: 3rem;
+    margin: 0; 
+    font-family: "Poppins", sans-serif;
+    font-size: 1.25rem;
+    font-weight: 300;
+}
+
+
+.nav-alt li:last-child {
+    margin-right: 6.5rem;
+}
+
+.container-nav-main {
+    width: 100%;
+    display: flex;
+    justify-content: flex-start;
+}
+
+.nav-main ul li a,
+.nav-alt ul li a {
+  color: inherit; 
+  text-decoration: none; 
+  font-family: "Poppins", sans-serif;
+  font-size: 1.25rem;
+  font-weight: 300;
+}
+
+.nav-main ul li a:hover,
+.nav-alt ul li a:hover {
+  cursor: pointer;
+  transform: scale(1.03);
+  transition: all 0.3s ease;
+}
